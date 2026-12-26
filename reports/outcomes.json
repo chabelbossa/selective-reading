@@ -1,0 +1,20 @@
+{
+  "outputs": {
+    "calibration.json": "e95734fbdc1a058ea0041b0ddb964d957a67675508de7ec192bb86e9edb41fe5",
+    "cases.jsonl": "3c15246b0e2108c3f2bc4bfd8155b8f79808576146c203235b49ed541ddf1e0a",
+    "checks.json": "030d692b419d886b388895bd81133259af6fb34bbd8133bd19909792cba34659",
+    "config.json": "c329eb2f492935dedff25bc769d8741949d58e638a854a8664164676ddc03262",
+    "episodes.jsonl.gz": "f3e2cf7e92d24e50b3c4c296d81b468f2b585f01c55ebba5d14762f7985a6bf1",
+    "exact.jsonl.gz": "fd26f6aae5e287baa4e9f43d678736132f2fa29e9de9fa5eeb4a6020db1dcf0b",
+    "failures.jsonl": "48c10c2ccb0db872beabc1704cef68066d136148c0a2a3448e79f88f67b97e61",
+    "metrics.json": "4d949f2905c771a91f92c9b2a169770a20e9b0313d9ed06e670611dde201ac44",
+    "partition_hashes.json": "1b821d11d7f0547aaba27dbed9bdb5305432305c121582051079da8f96727544",
+    "readings.jsonl": "b54572b1661b3ff67a66ac1fc1bfce716972a425998246ca1bbdfb71160e41b0",
+    "trajectories.jsonl.gz": "06d30aeab92e74d46491f788d47912188abee5c1310b50cbae8626b84d07beb4"
+  },
+  "release": {
+    "id": "hard-pilot-local-7bbdc5eb334d",
+    "semantic": "05cf17cd18b48fe699ac26d890518222a597149d3dee9cb555a087a11f920336",
+    "source": "d77cd770e598ca3483af5de78fd4def203c2ee830b5b0b1be8b36d4829cd0563"
+  }
+}

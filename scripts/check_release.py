@@ -36,7 +36,13 @@ def inventory() -> dict:
         for path in folder.iterdir()
         if path.is_file() and path.name != ".DS_Store"
     ]
-    paths.extend([REPORTS / "redesign/index.md", REPORTS / "replay-compatibility.json"])
+    paths.extend(
+        [
+            REPORTS / "redesign/index.md",
+            REPORTS / "replay-compatibility.json",
+            REPORTS / "outcomes.json",
+        ]
+    )
     runs = {}
     for name in PILOTS:
         stamp = read(REPORTS / name / "summary.json")["stamp"]
@@ -182,8 +188,11 @@ def check_traces(data: dict) -> int:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--run", type=Path, help="also verify a fresh hard-pilot local run")
-    parser.add_argument(
+    extra = parser.add_mutually_exclusive_group()
+    extra.add_argument(
+        "--run", type=Path, help="also require a byte match on all 12 primary outputs"
+    )
+    extra.add_argument(
         "--print-manifest", action="store_true", help="print inventory instead of comparing it"
     )
     args = parser.parse_args()
@@ -215,7 +224,8 @@ def main() -> None:
             "fresh source differs",
         )
         require(
-            fresh["semantic"] == recorded["release"]["semantic"], "fresh semantic digest differs"
+            fresh["semantic"] == recorded["release"]["semantic"],
+            "fresh semantic digest differs. Compare verified outcomes separately with scripts/compare_outcomes.py",
         )
         print(
             f"{fresh['id']} matches the release replay of the primary run on deterministic outputs"

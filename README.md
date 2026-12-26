@@ -68,13 +68,14 @@ For a small end-to-end run, then the full main pilot, use the following commands
 python -m aletheia run --profile hard-smoke --backend local --out runs/hard-smoke-local
 python -m aletheia verify --run runs/hard-smoke-local
 python -m aletheia run --profile hard-pilot --backend local --out runs/hard-pilot-local
-PYTHONPATH=src python -S -m aletheia verify --run runs/hard-pilot-local
+PYTHONPATH=src python -S scripts/compare_outcomes.py runs/hard-pilot-local
 python -m aletheia replay --run runs/hard-pilot-local --case bad
 python -m aletheia report --run runs/hard-pilot-local --out runs/report
 python -S papers/check_primary.py runs/hard-pilot-local
 python -S papers/check_exact_choices.py runs/hard-pilot-local
-PYTHONPATH=src python -S scripts/check_release.py --run runs/hard-pilot-local
 ```
+
+`compare_outcomes.py` runs the full verifier, then checks the readings, decisions, errors and costs against the [recorded outcomes](reports/outcomes.json). It reports `outcomes_match` and `same_12_files` separately. Tiny differences in fitted parameters can change the file hashes even when every decision agrees. Keep any mismatch for inspection. The [comparison instructions](REPRODUCE.md#comparing-runs-on-different-computers) explain the stricter byte check and the limits of cross-platform evidence.
 
 The [reproduction guide](REPRODUCE.md) covers the matched controls, simulation, historical profiles, optional frozen reader, clean replay and website rebuild. The [evidence index](reports/manifest.json) identifies the measured runs. Raw generated runs, private working notes, trained parameters and third-party weights are excluded. New runs create their own records.
 
