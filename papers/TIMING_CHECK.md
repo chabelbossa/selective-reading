@@ -1,0 +1,7 @@
+# Frozen reader timing sensitivity
+
+**19 December 2026, 21:30 UTC.** This is an additional timing check after observing the first full run. Seed 11 logged a 3.606 s pair request and a 4.662 s entropy request. Both delays were concentrated in paid inference. The paired interval for the original mean time saving of pair against batch-all crossed zero. The cause of the stalls is unknown. Keep those observations in the main result.
+
+Before measuring again, fix a single repeat across all 256 original test groups. Reuse the exact model files, learned cheap parameters, validation response model, thresholds and stored input distribution of the frozen run. Use the seed 11 decision rule for pair, entropy, all three new baselines and batch-all. Warm up the six methods on the same five validation groups. Shuffle these six within each request using a separate deterministic timing stream. Run sequentially with no parallel study process. Use the original live code and require agreement with each full potential trajectory and the saved proof. Collect all 1,536 records. Exclude none.
+
+Report arithmetic mean, median, 95th percentile and maximum, plus the paired difference from batch-all over the same 2,000 workflow draws. Report both measurements. Do not replace the original table, combine the times into a single estimate or infer a cause for host scheduling variability. This second ordering and smaller set of competing methods can change wall time. It tests repeatability on this machine only.

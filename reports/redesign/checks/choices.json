@@ -1,0 +1,192 @@
+{
+  "bridge-pilot-local": {
+    "by_policy": {
+      "margin": {
+        "differs_from_entropy": 260,
+        "fallback": 0,
+        "fallback_multiple": 0,
+        "multiple_available": 395,
+        "purchases": 399
+      },
+      "voi": {
+        "differs_from_entropy": 239,
+        "fallback": 51,
+        "fallback_multiple": 51,
+        "multiple_available": 401,
+        "purchases": 409
+      },
+      "voi2": {
+        "differs_from_entropy": 254,
+        "differs_from_one_step": 65,
+        "fallback": 2,
+        "fallback_multiple": 2,
+        "multiple_available": 394,
+        "purchases": 401
+      }
+    },
+    "id": "bridge-pilot-local-a940730a9ada",
+    "test_workflows": 256,
+    "two_vs_one": {
+      "different_mistake_flag": 1,
+      "different_order_or_contents": 59,
+      "different_return": 1,
+      "different_set": 41,
+      "extra_price_for_two": -26,
+      "same_price": 219,
+      "two_costs_less": 23,
+      "two_costs_more": 14
+    }
+  },
+  "familiar-pilot-local": {
+    "by_policy": {
+      "margin": {
+        "differs_from_entropy": 329,
+        "fallback": 186,
+        "fallback_multiple": 104,
+        "multiple_available": 746,
+        "purchases": 884
+      },
+      "voi": {
+        "differs_from_entropy": 194,
+        "fallback": 609,
+        "fallback_multiple": 460,
+        "multiple_available": 774,
+        "purchases": 928
+      },
+      "voi2": {
+        "differs_from_entropy": 224,
+        "differs_from_one_step": 46,
+        "fallback": 557,
+        "fallback_multiple": 410,
+        "multiple_available": 776,
+        "purchases": 928
+      }
+    },
+    "id": "familiar-pilot-local-a81c90c4bb62",
+    "test_workflows": 256,
+    "two_vs_one": {
+      "different_mistake_flag": 0,
+      "different_order_or_contents": 40,
+      "different_return": 0,
+      "different_set": 7,
+      "extra_price_for_two": 1,
+      "same_price": 249,
+      "two_costs_less": 3,
+      "two_costs_more": 4
+    }
+  },
+  "hard-pilot-encoder": {
+    "by_policy": {
+      "margin": {
+        "differs_from_entropy": 72,
+        "fallback": 557,
+        "fallback_multiple": 412,
+        "multiple_available": 539,
+        "purchases": 687
+      },
+      "voi": {
+        "differs_from_entropy": 63,
+        "fallback": 598,
+        "fallback_multiple": 453,
+        "multiple_available": 550,
+        "purchases": 700
+      },
+      "voi2": {
+        "differs_from_entropy": 89,
+        "differs_from_one_step": 23,
+        "fallback": 571,
+        "fallback_multiple": 425,
+        "multiple_available": 550,
+        "purchases": 700
+      }
+    },
+    "id": "hard-pilot-encoder-18044d5d0832",
+    "test_workflows": 256,
+    "two_vs_one": {
+      "different_mistake_flag": 0,
+      "different_order_or_contents": 22,
+      "different_return": 0,
+      "different_set": 0,
+      "extra_price_for_two": 0,
+      "same_price": 256,
+      "two_costs_less": 0,
+      "two_costs_more": 0
+    }
+  },
+  "hard-pilot-local": {
+    "by_policy": {
+      "margin": {
+        "differs_from_entropy": 330,
+        "fallback": 157,
+        "fallback_multiple": 83,
+        "multiple_available": 671,
+        "purchases": 781
+      },
+      "voi": {
+        "differs_from_entropy": 233,
+        "fallback": 433,
+        "fallback_multiple": 334,
+        "multiple_available": 675,
+        "purchases": 785
+      },
+      "voi2": {
+        "differs_from_entropy": 253,
+        "differs_from_one_step": 47,
+        "fallback": 391,
+        "fallback_multiple": 287,
+        "multiple_available": 676,
+        "purchases": 786
+      }
+    },
+    "id": "hard-pilot-local-a2f32a089f09",
+    "test_workflows": 256,
+    "two_vs_one": {
+      "different_mistake_flag": 0,
+      "different_order_or_contents": 44,
+      "different_return": 0,
+      "different_set": 17,
+      "extra_price_for_two": 1,
+      "same_price": 240,
+      "two_costs_less": 7,
+      "two_costs_more": 9
+    }
+  },
+  "hard-pilot-sim": {
+    "by_policy": {
+      "margin": {
+        "differs_from_entropy": 296,
+        "fallback": 327,
+        "fallback_multiple": 180,
+        "multiple_available": 749,
+        "purchases": 928
+      },
+      "voi": {
+        "differs_from_entropy": 196,
+        "fallback": 633,
+        "fallback_multiple": 457,
+        "multiple_available": 763,
+        "purchases": 949
+      },
+      "voi2": {
+        "differs_from_entropy": 227,
+        "differs_from_one_step": 44,
+        "fallback": 590,
+        "fallback_multiple": 409,
+        "multiple_available": 770,
+        "purchases": 957
+      }
+    },
+    "id": "hard-pilot-simulated-9e062342614f",
+    "test_workflows": 256,
+    "two_vs_one": {
+      "different_mistake_flag": 2,
+      "different_order_or_contents": 41,
+      "different_return": 4,
+      "different_set": 6,
+      "extra_price_for_two": 15,
+      "same_price": 250,
+      "two_costs_less": 1,
+      "two_costs_more": 5
+    }
+  }
+}

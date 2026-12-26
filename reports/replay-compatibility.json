@@ -1,0 +1,33 @@
+{
+  "byte_identical": [
+    "cases.jsonl",
+    "config.json",
+    "partition_hashes.json",
+    "models.json",
+    "readings.jsonl",
+    "exact.jsonl.gz",
+    "trajectories.jsonl.gz",
+    "checks.json",
+    "metrics.json"
+  ],
+  "calibration_systems": 45,
+  "changed_source_files": [
+    "src/aletheia/replay.py",
+    "src/aletheia/verification.py",
+    "tests/test_evidence.py"
+  ],
+  "matched_except_calibration_reference": {
+    "episodes.jsonl.gz": 24096,
+    "failures.jsonl": 1165
+  },
+  "pilot": {
+    "id": "hard-pilot-local-a2f32a089f09",
+    "semantic": "94b674d51e61b151c7d89959bb5ab1c590647a3ac6fdbf9c8cfa61a67ac86ac4",
+    "source": "b6d84c0f66697607bc6b0b46614cd2a350b3e0a17cc07bde19f8604812875c75"
+  },
+  "release": {
+    "id": "hard-pilot-local-7bbdc5eb334d",
+    "semantic": "05cf17cd18b48fe699ac26d890518222a597149d3dee9cb555a087a11f920336",
+    "source": "d77cd770e598ca3483af5de78fd4def203c2ee830b5b0b1be8b36d4829cd0563"
+  }
+}

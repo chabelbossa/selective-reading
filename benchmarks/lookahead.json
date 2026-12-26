@@ -1,0 +1,7 @@
+{
+  "schema": "workflow.v1",
+  "source": "s", "goal": "t", "nodes": ["s", "t"],
+  "facts": [{"id": "a", "price": 2}, {"id": "b", "price": 2}, {"id": "c", "price": 1}],
+  "cnf": [], "epsilon": 0,
+  "edges": [["use", "s", "t", 1, ["a", "b"]]]
+}

@@ -1,0 +1,263 @@
+{
+  "backend": "local",
+  "bit_diagnostics": {
+    "calibration": {
+      "bigram_at_endpoint": 0,
+      "bigram_wrong": 108,
+      "cheap_at_endpoint": 0,
+      "cheap_wrong": 304,
+      "items": 915,
+      "paid_at_endpoint": 0,
+      "paid_wrong": 112
+    },
+    "concentrated": {
+      "bigram_at_endpoint": 0,
+      "bigram_wrong": 22,
+      "cheap_at_endpoint": 0,
+      "cheap_wrong": 61,
+      "items": 146,
+      "paid_at_endpoint": 0,
+      "paid_wrong": 19
+    },
+    "dense": {
+      "bigram_at_endpoint": 0,
+      "bigram_wrong": 14,
+      "cheap_at_endpoint": 0,
+      "cheap_wrong": 44,
+      "items": 146,
+      "paid_at_endpoint": 0,
+      "paid_wrong": 13
+    },
+    "large": {
+      "bigram_at_endpoint": 0,
+      "bigram_wrong": 14,
+      "cheap_at_endpoint": 0,
+      "cheap_wrong": 48,
+      "items": 142,
+      "paid_at_endpoint": 0,
+      "paid_wrong": 14
+    },
+    "mesh": {
+      "bigram_at_endpoint": 0,
+      "bigram_wrong": 28,
+      "cheap_at_endpoint": 0,
+      "cheap_wrong": 80,
+      "items": 192,
+      "paid_at_endpoint": 0,
+      "paid_wrong": 34
+    },
+    "novel": {
+      "bigram_at_endpoint": 0,
+      "bigram_wrong": 72,
+      "cheap_at_endpoint": 0,
+      "cheap_wrong": 70,
+      "items": 147,
+      "opposite_status_same_features": 147,
+      "paid_at_endpoint": 0,
+      "paid_wrong": 82
+    },
+    "test": {
+      "bigram_at_endpoint": 0,
+      "bigram_wrong": 149,
+      "cheap_at_endpoint": 0,
+      "cheap_wrong": 373,
+      "items": 1149,
+      "paid_at_endpoint": 0,
+      "paid_wrong": 139
+    }
+  },
+  "exact_price": {
+    "entropy": 5.245936414930555,
+    "linear": 3.4510009765625,
+    "lookahead": 3.4371337890625,
+    "mlp": 3.4128824869791665,
+    "optimal": 3.2410237630208334,
+    "pair": 3.9194797092013887,
+    "path": 3.611553276909722,
+    "random": 5.729530164930556,
+    "read_all": 9.05859375,
+    "regions": 3.936520724826389,
+    "voi": 3.457283528645833,
+    "voi2": 3.3222412109375
+  },
+  "id": "hard-pilot-local-a2f32a089f09",
+  "pair_more_expensive_E": 3,
+  "pair_vs_batch": {
+    "extra_ms": 0.181145671875,
+    "faster": 79,
+    "fewer_items": 327,
+    "hypothetical_extra_us_per_item_to_tie": 141.81434862385322
+  },
+  "pair_vs_world": {
+    "bad_at_earlier": 8,
+    "earlier": 98,
+    "whole_correct_at_earlier": 57
+  },
+  "paired_saving": {
+    "price": 0.09837962962962965,
+    "reads": 0.0825892857142857
+  },
+  "request_totals": {
+    "cheap/decision": {
+      "answers": 104,
+      "bad": 15,
+      "bad_at_prefix_zero": 15,
+      "paid_calls": 0,
+      "price": 0,
+      "reads": 0,
+      "requests": 256,
+      "truth_excluded": 36
+    },
+    "entropy/confidence": {
+      "answers": 155,
+      "bad": 15,
+      "bad_at_prefix_zero": 5,
+      "paid_calls": 752,
+      "price": 1439,
+      "reads": 752,
+      "requests": 256,
+      "truth_excluded": 82
+    },
+    "entropy/decision": {
+      "answers": 149,
+      "bad": 7,
+      "bad_at_prefix_zero": 0,
+      "paid_calls": 896,
+      "price": 1728,
+      "reads": 896,
+      "requests": 256,
+      "truth_excluded": 17
+    },
+    "entropy/world": {
+      "answers": 104,
+      "bad": 3,
+      "bad_at_prefix_zero": 0,
+      "paid_calls": 1010,
+      "price": 2001,
+      "reads": 1010,
+      "requests": 256,
+      "truth_excluded": 9
+    },
+    "linear/decision": {
+      "answers": 175,
+      "bad": 10,
+      "bad_at_prefix_zero": 0,
+      "paid_calls": 854,
+      "price": 1673,
+      "reads": 854,
+      "requests": 256,
+      "truth_excluded": 24
+    },
+    "margin/decision": {
+      "answers": 161,
+      "bad": 9,
+      "bad_at_prefix_zero": 0,
+      "paid_calls": 781,
+      "price": 1545,
+      "reads": 781,
+      "requests": 256,
+      "truth_excluded": 19
+    },
+    "mlp/decision": {
+      "answers": 175,
+      "bad": 11,
+      "bad_at_prefix_zero": 0,
+      "paid_calls": 828,
+      "price": 1611,
+      "reads": 828,
+      "requests": 256,
+      "truth_excluded": 26
+    },
+    "pair/confidence": {
+      "answers": 155,
+      "bad": 16,
+      "bad_at_prefix_zero": 5,
+      "paid_calls": 697,
+      "price": 1342,
+      "reads": 697,
+      "requests": 256,
+      "truth_excluded": 89
+    },
+    "pair/decision": {
+      "answers": 172,
+      "bad": 12,
+      "bad_at_prefix_zero": 0,
+      "paid_calls": 822,
+      "price": 1558,
+      "reads": 822,
+      "requests": 256,
+      "truth_excluded": 25
+    },
+    "pair/world": {
+      "answers": 109,
+      "bad": 3,
+      "bad_at_prefix_zero": 0,
+      "paid_calls": 1014,
+      "price": 2014,
+      "reads": 1014,
+      "requests": 256,
+      "truth_excluded": 10
+    },
+    "path/decision": {
+      "answers": 167,
+      "bad": 10,
+      "bad_at_prefix_zero": 0,
+      "paid_calls": 839,
+      "price": 1653,
+      "reads": 839,
+      "requests": 256,
+      "truth_excluded": 21
+    },
+    "random/decision": {
+      "answers": 173,
+      "bad": 11,
+      "bad_at_prefix_zero": 0,
+      "paid_calls": 875,
+      "price": 1742,
+      "reads": 875,
+      "requests": 256,
+      "truth_excluded": 26
+    },
+    "read_all/decision": {
+      "answers": 189,
+      "bad": 13,
+      "bad_at_prefix_zero": 0,
+      "paid_calls": 256,
+      "price": 2319,
+      "reads": 1149,
+      "requests": 256,
+      "truth_excluded": 39
+    },
+    "regions/decision": {
+      "answers": 172,
+      "bad": 12,
+      "bad_at_prefix_zero": 0,
+      "paid_calls": 829,
+      "price": 1572,
+      "reads": 829,
+      "requests": 256,
+      "truth_excluded": 25
+    },
+    "voi/decision": {
+      "answers": 173,
+      "bad": 11,
+      "bad_at_prefix_zero": 0,
+      "paid_calls": 785,
+      "price": 1519,
+      "reads": 785,
+      "requests": 256,
+      "truth_excluded": 25
+    },
+    "voi2/decision": {
+      "answers": 173,
+      "bad": 11,
+      "bad_at_prefix_zero": 0,
+      "paid_calls": 786,
+      "price": 1520,
+      "reads": 786,
+      "requests": 256,
+      "truth_excluded": 25
+    }
+  },
+  "seed": 11
+}

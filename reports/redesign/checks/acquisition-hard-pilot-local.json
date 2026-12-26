@@ -1,0 +1,46 @@
+{
+  "all_actions_checked": 6336,
+  "by_policy": {
+    "margin": {
+      "calibration_actions": 855,
+      "calibration_fallback": 217,
+      "calibration_traces": 199,
+      "mesh_actions": 192,
+      "mesh_fallback": 58,
+      "mesh_traces": 32,
+      "test_actions": 1065,
+      "test_fallback": 239,
+      "test_first_fallback": 0,
+      "test_traces": 256
+    },
+    "voi": {
+      "calibration_actions": 855,
+      "calibration_fallback": 557,
+      "calibration_traces": 199,
+      "mesh_actions": 192,
+      "mesh_fallback": 120,
+      "mesh_traces": 32,
+      "test_actions": 1065,
+      "test_fallback": 702,
+      "test_first_fallback": 28,
+      "test_traces": 256
+    },
+    "voi2": {
+      "calibration_actions": 855,
+      "calibration_fallback": 520,
+      "calibration_traces": 199,
+      "mesh_actions": 192,
+      "mesh_fallback": 98,
+      "mesh_traces": 32,
+      "test_actions": 1065,
+      "test_fallback": 653,
+      "test_first_fallback": 11,
+      "test_traces": 256
+    }
+  },
+  "different_first_voi_vs_voi2": 27,
+  "id": "hard-pilot-local-a2f32a089f09",
+  "response_fit_groups": 64,
+  "seed": 11,
+  "test_first_actions": 237
+}

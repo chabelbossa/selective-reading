@@ -1,0 +1,701 @@
+{
+  "bootstrap": "2,000 paired draws of 256 workflows. Fixed models and thresholds. Descriptive only.",
+  "convention": "Hard minus named control. Reader errors per notice. Decision rates and prices per workflow. Positive means higher on hard.",
+  "invoices": {
+    "bridge": {
+      "cheap": {
+        "abstained": 209,
+        "answered": 47,
+        "bad": 5,
+        "cost": 0,
+        "cost_on_abstention": 0,
+        "cost_on_answers": 0
+      },
+      "entropy": {
+        "abstained": 0,
+        "answered": 256,
+        "bad": 10,
+        "cost": 1265,
+        "cost_on_abstention": 0,
+        "cost_on_answers": 1265
+      },
+      "linear": {
+        "abstained": 0,
+        "answered": 256,
+        "bad": 6,
+        "cost": 852,
+        "cost_on_abstention": 0,
+        "cost_on_answers": 852
+      },
+      "margin": {
+        "abstained": 0,
+        "answered": 256,
+        "bad": 10,
+        "cost": 770,
+        "cost_on_abstention": 0,
+        "cost_on_answers": 770
+      },
+      "mlp": {
+        "abstained": 0,
+        "answered": 256,
+        "bad": 8,
+        "cost": 827,
+        "cost_on_abstention": 0,
+        "cost_on_answers": 827
+      },
+      "pair": {
+        "abstained": 0,
+        "answered": 256,
+        "bad": 9,
+        "cost": 934,
+        "cost_on_abstention": 0,
+        "cost_on_answers": 934
+      },
+      "path": {
+        "abstained": 0,
+        "answered": 256,
+        "bad": 6,
+        "cost": 943,
+        "cost_on_abstention": 0,
+        "cost_on_answers": 943
+      },
+      "random": {
+        "abstained": 0,
+        "answered": 256,
+        "bad": 8,
+        "cost": 1330,
+        "cost_on_abstention": 0,
+        "cost_on_answers": 1330
+      },
+      "read_all": {
+        "abstained": 0,
+        "answered": 256,
+        "bad": 0,
+        "cost": 2319,
+        "cost_on_abstention": 0,
+        "cost_on_answers": 2319
+      },
+      "regions": {
+        "abstained": 0,
+        "answered": 256,
+        "bad": 9,
+        "cost": 943,
+        "cost_on_abstention": 0,
+        "cost_on_answers": 943
+      },
+      "voi": {
+        "abstained": 0,
+        "answered": 256,
+        "bad": 6,
+        "cost": 783,
+        "cost_on_abstention": 0,
+        "cost_on_answers": 783
+      },
+      "voi2": {
+        "abstained": 0,
+        "answered": 256,
+        "bad": 7,
+        "cost": 757,
+        "cost_on_abstention": 0,
+        "cost_on_answers": 757
+      }
+    },
+    "familiar": {
+      "cheap": {
+        "abstained": 188,
+        "answered": 68,
+        "bad": 11,
+        "cost": 0,
+        "cost_on_abstention": 0,
+        "cost_on_answers": 0
+      },
+      "entropy": {
+        "abstained": 125,
+        "answered": 131,
+        "bad": 12,
+        "cost": 1877,
+        "cost_on_abstention": 1166,
+        "cost_on_answers": 711
+      },
+      "linear": {
+        "abstained": 111,
+        "answered": 145,
+        "bad": 14,
+        "cost": 2001,
+        "cost_on_abstention": 1065,
+        "cost_on_answers": 936
+      },
+      "margin": {
+        "abstained": 113,
+        "answered": 143,
+        "bad": 17,
+        "cost": 1768,
+        "cost_on_abstention": 1070,
+        "cost_on_answers": 698
+      },
+      "mlp": {
+        "abstained": 117,
+        "answered": 139,
+        "bad": 15,
+        "cost": 2001,
+        "cost_on_abstention": 1113,
+        "cost_on_answers": 888
+      },
+      "pair": {
+        "abstained": 116,
+        "answered": 140,
+        "bad": 15,
+        "cost": 1925,
+        "cost_on_abstention": 1096,
+        "cost_on_answers": 829
+      },
+      "path": {
+        "abstained": 111,
+        "answered": 145,
+        "bad": 16,
+        "cost": 1878,
+        "cost_on_abstention": 1046,
+        "cost_on_answers": 832
+      },
+      "random": {
+        "abstained": 106,
+        "answered": 150,
+        "bad": 17,
+        "cost": 1889,
+        "cost_on_abstention": 1009,
+        "cost_on_answers": 880
+      },
+      "read_all": {
+        "abstained": 110,
+        "answered": 146,
+        "bad": 15,
+        "cost": 2319,
+        "cost_on_abstention": 1054,
+        "cost_on_answers": 1265
+      },
+      "regions": {
+        "abstained": 118,
+        "answered": 138,
+        "bad": 15,
+        "cost": 1943,
+        "cost_on_abstention": 1116,
+        "cost_on_answers": 827
+      },
+      "voi": {
+        "abstained": 117,
+        "answered": 139,
+        "bad": 15,
+        "cost": 1829,
+        "cost_on_abstention": 1099,
+        "cost_on_answers": 730
+      },
+      "voi2": {
+        "abstained": 117,
+        "answered": 139,
+        "bad": 15,
+        "cost": 1830,
+        "cost_on_abstention": 1099,
+        "cost_on_answers": 731
+      }
+    },
+    "hard": {
+      "cheap": {
+        "abstained": 152,
+        "answered": 104,
+        "bad": 15,
+        "cost": 0,
+        "cost_on_abstention": 0,
+        "cost_on_answers": 0
+      },
+      "entropy": {
+        "abstained": 107,
+        "answered": 149,
+        "bad": 7,
+        "cost": 1728,
+        "cost_on_abstention": 978,
+        "cost_on_answers": 750
+      },
+      "linear": {
+        "abstained": 81,
+        "answered": 175,
+        "bad": 10,
+        "cost": 1673,
+        "cost_on_abstention": 738,
+        "cost_on_answers": 935
+      },
+      "margin": {
+        "abstained": 95,
+        "answered": 161,
+        "bad": 9,
+        "cost": 1545,
+        "cost_on_abstention": 874,
+        "cost_on_answers": 671
+      },
+      "mlp": {
+        "abstained": 81,
+        "answered": 175,
+        "bad": 11,
+        "cost": 1611,
+        "cost_on_abstention": 738,
+        "cost_on_answers": 873
+      },
+      "pair": {
+        "abstained": 84,
+        "answered": 172,
+        "bad": 12,
+        "cost": 1558,
+        "cost_on_abstention": 762,
+        "cost_on_answers": 796
+      },
+      "path": {
+        "abstained": 89,
+        "answered": 167,
+        "bad": 10,
+        "cost": 1653,
+        "cost_on_abstention": 818,
+        "cost_on_answers": 835
+      },
+      "random": {
+        "abstained": 83,
+        "answered": 173,
+        "bad": 11,
+        "cost": 1742,
+        "cost_on_abstention": 756,
+        "cost_on_answers": 986
+      },
+      "read_all": {
+        "abstained": 67,
+        "answered": 189,
+        "bad": 13,
+        "cost": 2319,
+        "cost_on_abstention": 609,
+        "cost_on_answers": 1710
+      },
+      "regions": {
+        "abstained": 84,
+        "answered": 172,
+        "bad": 12,
+        "cost": 1572,
+        "cost_on_abstention": 762,
+        "cost_on_answers": 810
+      },
+      "voi": {
+        "abstained": 83,
+        "answered": 173,
+        "bad": 11,
+        "cost": 1519,
+        "cost_on_abstention": 749,
+        "cost_on_answers": 770
+      },
+      "voi2": {
+        "abstained": 83,
+        "answered": 173,
+        "bad": 11,
+        "cost": 1520,
+        "cost_on_abstention": 749,
+        "cost_on_answers": 771
+      }
+    }
+  },
+  "matched": {
+    "bridge": {
+      "notices": 1149,
+      "paired_intervals": {
+        "bigram_errors": [
+          0.0817717206132879,
+          0.12521588946459414
+        ],
+        "cheap_errors": [
+          -0.2234982332155477,
+          -0.1512455516014235
+        ],
+        "entropy_coverage": [
+          -0.48046875,
+          -0.359375
+        ],
+        "entropy_error": [
+          -0.0390625,
+          0.015625
+        ],
+        "entropy_price": [
+          1.43359375,
+          2.2265625
+        ],
+        "margin_coverage": [
+          -0.4296875,
+          -0.3125
+        ],
+        "margin_error": [
+          -0.03515625,
+          0.02734375
+        ],
+        "margin_price": [
+          2.62109375,
+          3.46484375
+        ],
+        "paid_errors": [
+          0.10167992926613616,
+          0.14054514480408858
+        ],
+        "pair_coverage": [
+          -0.38671875,
+          -0.26953125
+        ],
+        "pair_error": [
+          -0.015625,
+          0.0390625
+        ],
+        "pair_price": [
+          2.00390625,
+          2.875
+        ],
+        "read_all_coverage": [
+          -0.31640625,
+          -0.2109375
+        ],
+        "read_all_error": [
+          0.0234375,
+          0.08203125
+        ],
+        "read_all_price": [
+          0.0,
+          0.0
+        ],
+        "voi2_coverage": [
+          -0.3828125,
+          -0.26953125
+        ],
+        "voi2_error": [
+          -0.01171875,
+          0.04296875
+        ],
+        "voi2_price": [
+          2.58984375,
+          3.41015625
+        ],
+        "voi_coverage": [
+          -0.3828125,
+          -0.26953125
+        ],
+        "voi_error": [
+          -0.0078125,
+          0.046875
+        ],
+        "voi_price": [
+          2.50390625,
+          3.3046875
+        ]
+      },
+      "rates_and_mean_prices": {
+        "bigram_errors": {
+          "difference": 0.10356832027850305,
+          "hard_less": 17,
+          "hard_more": 99
+        },
+        "cheap_errors": {
+          "difference": -0.18798955613577023,
+          "hard_less": 150,
+          "hard_more": 37
+        },
+        "entropy_coverage": {
+          "difference": -0.41796875,
+          "hard_less": 107,
+          "hard_more": 0
+        },
+        "entropy_error": {
+          "difference": -0.01171875,
+          "hard_less": 8,
+          "hard_more": 5
+        },
+        "entropy_price": {
+          "difference": 1.80859375,
+          "hard_less": 34,
+          "hard_more": 135
+        },
+        "margin_coverage": {
+          "difference": -0.37109375,
+          "hard_less": 95,
+          "hard_more": 0
+        },
+        "margin_error": {
+          "difference": -0.00390625,
+          "hard_less": 8,
+          "hard_more": 7
+        },
+        "margin_price": {
+          "difference": 3.02734375,
+          "hard_less": 24,
+          "hard_more": 181
+        },
+        "paid_errors": {
+          "difference": 0.12097476066144473,
+          "hard_less": 0,
+          "hard_more": 106
+        },
+        "pair_coverage": {
+          "difference": -0.328125,
+          "hard_less": 84,
+          "hard_more": 0
+        },
+        "pair_error": {
+          "difference": 0.01171875,
+          "hard_less": 5,
+          "hard_more": 8
+        },
+        "pair_price": {
+          "difference": 2.4375,
+          "hard_less": 32,
+          "hard_more": 151
+        },
+        "read_all_coverage": {
+          "difference": -0.26171875,
+          "hard_less": 67,
+          "hard_more": 0
+        },
+        "read_all_error": {
+          "difference": 0.05078125,
+          "hard_less": 0,
+          "hard_more": 13
+        },
+        "read_all_price": {
+          "difference": 0.0,
+          "hard_less": 0,
+          "hard_more": 0
+        },
+        "voi2_coverage": {
+          "difference": -0.32421875,
+          "hard_less": 83,
+          "hard_more": 0
+        },
+        "voi2_error": {
+          "difference": 0.015625,
+          "hard_less": 5,
+          "hard_more": 9
+        },
+        "voi2_price": {
+          "difference": 2.98046875,
+          "hard_less": 24,
+          "hard_more": 172
+        },
+        "voi_coverage": {
+          "difference": -0.32421875,
+          "hard_less": 83,
+          "hard_more": 0
+        },
+        "voi_error": {
+          "difference": 0.01953125,
+          "hard_less": 4,
+          "hard_more": 9
+        },
+        "voi_price": {
+          "difference": 2.875,
+          "hard_less": 24,
+          "hard_more": 172
+        }
+      },
+      "workflows": 256
+    },
+    "familiar": {
+      "notices": 1149,
+      "paired_intervals": {
+        "bigram_errors": [
+          -0.009425878320479864,
+          0.026200873362445413
+        ],
+        "cheap_errors": [
+          -0.056847545219638244,
+          -0.006932409012131715
+        ],
+        "entropy_coverage": [
+          -0.00390625,
+          0.140625
+        ],
+        "entropy_error": [
+          -0.05078125,
+          0.01171875
+        ],
+        "entropy_price": [
+          -0.890625,
+          -0.27734375
+        ],
+        "margin_coverage": [
+          -0.00390625,
+          0.13671875
+        ],
+        "margin_error": [
+          -0.06640625,
+          0.00390625
+        ],
+        "margin_price": [
+          -1.22265625,
+          -0.51171875
+        ],
+        "paid_errors": [
+          -0.04526046114432109,
+          -0.005789909015715467
+        ],
+        "pair_coverage": [
+          0.0546875,
+          0.1953125
+        ],
+        "pair_error": [
+          -0.046875,
+          0.02734375
+        ],
+        "pair_price": [
+          -1.80078125,
+          -1.05078125
+        ],
+        "read_all_coverage": [
+          0.09765625,
+          0.23828125
+        ],
+        "read_all_error": [
+          -0.04296875,
+          0.02734375
+        ],
+        "read_all_price": [
+          0.0,
+          0.0
+        ],
+        "voi2_coverage": [
+          0.0625,
+          0.19921875
+        ],
+        "voi2_error": [
+          -0.046875,
+          0.01953125
+        ],
+        "voi2_price": [
+          -1.578125,
+          -0.828125
+        ],
+        "voi_coverage": [
+          0.0625,
+          0.19921875
+        ],
+        "voi_error": [
+          -0.046875,
+          0.01953125
+        ],
+        "voi_price": [
+          -1.57421875,
+          -0.82421875
+        ]
+      },
+      "rates_and_mean_prices": {
+        "bigram_errors": {
+          "difference": 0.007832898172323759,
+          "hard_less": 42,
+          "hard_more": 50
+        },
+        "cheap_errors": {
+          "difference": -0.03220191470844212,
+          "hard_less": 87,
+          "hard_more": 59
+        },
+        "entropy_coverage": {
+          "difference": 0.0703125,
+          "hard_less": 36,
+          "hard_more": 54
+        },
+        "entropy_error": {
+          "difference": -0.01953125,
+          "hard_less": 10,
+          "hard_more": 5
+        },
+        "entropy_price": {
+          "difference": -0.58203125,
+          "hard_less": 66,
+          "hard_more": 35
+        },
+        "margin_coverage": {
+          "difference": 0.0703125,
+          "hard_less": 35,
+          "hard_more": 53
+        },
+        "margin_error": {
+          "difference": -0.03125,
+          "hard_less": 15,
+          "hard_more": 7
+        },
+        "margin_price": {
+          "difference": -0.87109375,
+          "hard_less": 91,
+          "hard_more": 43
+        },
+        "paid_errors": {
+          "difference": -0.02610966057441253,
+          "hard_less": 72,
+          "hard_more": 44
+        },
+        "pair_coverage": {
+          "difference": 0.125,
+          "hard_less": 29,
+          "hard_more": 61
+        },
+        "pair_error": {
+          "difference": -0.01171875,
+          "hard_less": 12,
+          "hard_more": 9
+        },
+        "pair_price": {
+          "difference": -1.43359375,
+          "hard_less": 88,
+          "hard_more": 17
+        },
+        "read_all_coverage": {
+          "difference": 0.16796875,
+          "hard_less": 25,
+          "hard_more": 68
+        },
+        "read_all_error": {
+          "difference": -0.0078125,
+          "hard_less": 12,
+          "hard_more": 10
+        },
+        "read_all_price": {
+          "difference": 0.0,
+          "hard_less": 0,
+          "hard_more": 0
+        },
+        "voi2_coverage": {
+          "difference": 0.1328125,
+          "hard_less": 27,
+          "hard_more": 61
+        },
+        "voi2_error": {
+          "difference": -0.015625,
+          "hard_less": 12,
+          "hard_more": 8
+        },
+        "voi2_price": {
+          "difference": -1.2109375,
+          "hard_less": 92,
+          "hard_more": 31
+        },
+        "voi_coverage": {
+          "difference": 0.1328125,
+          "hard_less": 27,
+          "hard_more": 61
+        },
+        "voi_error": {
+          "difference": -0.015625,
+          "hard_less": 12,
+          "hard_more": 8
+        },
+        "voi_price": {
+          "difference": -1.2109375,
+          "hard_less": 94,
+          "hard_more": 30
+        }
+      },
+      "workflows": 256
+    }
+  },
+  "runs": {
+    "bridge": "bridge-pilot-local-a940730a9ada",
+    "familiar": "familiar-pilot-local-a81c90c4bb62",
+    "hard": "hard-pilot-local-a2f32a089f09"
+  }
+}

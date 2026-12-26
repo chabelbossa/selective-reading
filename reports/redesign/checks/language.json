@@ -1,0 +1,87 @@
+{
+  "authority_and_truth_checked_including_twins": 4420,
+  "encoder_cases_matched": true,
+  "familiar_test_distinct_stripped_notices_all_seen": 496,
+  "intersections": {
+    "calibration/test": {
+      "notices": 0,
+      "stripped_notices": 0,
+      "stripped_sentences": 25
+    },
+    "train/calibration": {
+      "notices": 0,
+      "stripped_notices": 0,
+      "stripped_sentences": 0
+    },
+    "train/test": {
+      "notices": 0,
+      "stripped_notices": 0,
+      "stripped_sentences": 0
+    },
+    "train/validation": {
+      "notices": 0,
+      "stripped_notices": 0,
+      "stripped_sentences": 0
+    },
+    "validation/calibration": {
+      "notices": 0,
+      "stripped_notices": 0,
+      "stripped_sentences": 0
+    },
+    "validation/test": {
+      "notices": 0,
+      "stripped_notices": 0,
+      "stripped_sentences": 0
+    }
+  },
+  "legacy_train_test_raw_or_stripped_overlap": 0,
+  "matched_case_rows": 935,
+  "ordinary_test_sentences": 25,
+  "overlap_legacy_or_smoke": 0,
+  "profile": "pilot",
+  "same_fitted_models_hard_familiar": true,
+  "test_distinct_stripped_notices": 1149,
+  "test_kinds": {
+    "binding": 289,
+    "consensus": 420,
+    "marked": 440
+  },
+  "test_notices": 1149,
+  "test_word_ngrams": {
+    "1": {
+      "seen_in_train": 50,
+      "test_types": 100
+    },
+    "2": {
+      "seen_in_train": 261,
+      "test_types": 655
+    },
+    "3": {
+      "seen_in_train": 619,
+      "test_types": 2099
+    },
+    "5": {
+      "seen_in_train": 493,
+      "test_types": 9547
+    },
+    "8": {
+      "seen_in_train": 3,
+      "test_types": 18237
+    }
+  },
+  "unique_parents_by_split": {
+    "calibration": 199,
+    "change": 32,
+    "concentrated": 32,
+    "correlated": 32,
+    "dense": 32,
+    "invariant": 32,
+    "large": 32,
+    "mesh": 32,
+    "novel": 32,
+    "test": 256,
+    "train": 128,
+    "validation": 64
+  },
+  "verified_new_groups": 903
+}

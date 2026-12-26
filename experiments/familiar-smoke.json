@@ -1,0 +1,26 @@
+{
+  "profile": "familiar-smoke",
+  "root": 724633,
+  "model_seeds": [
+    11
+  ],
+  "train": 12,
+  "validation": 6,
+  "calibration": 19,
+  "test": 12,
+  "pairs_per_type": 2,
+  "stress_per_type": 2,
+  "audit": 300,
+  "alpha": "0.05",
+  "lambda": 4,
+  "bootstrap": 100,
+  "warmup": 1,
+  "primary": "pair vs entropy, decision, paid price, epsilon=0, seed=11",
+  "sensitivity": [
+    "unit",
+    "epsilon1",
+    "epsilon3"
+  ],
+  "design": 2,
+  "language": "familiar"
+}

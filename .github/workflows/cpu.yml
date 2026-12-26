@@ -1,0 +1,35 @@
+name: CPU evidence checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.18"
+      - run: uv sync --locked --extra local
+      - run: |
+          source .venv/bin/activate
+          ruff format --check src tests
+          ruff check src tests
+          mypy
+          pytest -q
+          PYTHONPATH=src python -S -m unittest discover -s tests -p test_core.py
+          python -m aletheia demo --track exact
+          python -m aletheia demo --track noisy
+          python -m aletheia audit --profile smoke
+          python -m aletheia run --profile smoke --backend simulated --out runs/ci-sim
+          PYTHONPATH=src python -S -m aletheia verify --run runs/ci-sim
+          PYTHONPATH=src python -S -m aletheia report --run runs/ci-sim --out runs/ci-report
+          python -m aletheia demo --fixture lookahead --track exact
+          python -m aletheia run --profile hard-smoke --backend simulated --out runs/ci-hard
+          PYTHONPATH=src python -S -m aletheia verify --run runs/ci-hard
+          PYTHONPATH=src python -S -m aletheia report --run runs/ci-hard --out runs/ci-hard-report

@@ -1,0 +1,42 @@
+# Developer environment
+.DS_Store
+.env
+.env.*
+!.env.example
+.venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+
+# Private local data and run outputs
+.cache/
+runs/
+local/
+data/private/
+data/generated/
+models/
+checkpoints/
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.ckpt
+wandb/
+mlruns/
+*.pem
+*.key
+
+# Keep source, tiny fixtures, locked dependencies, protocols, manifests
+# selected for review, reproducible tables and human-readable reports visible.
+.hypothesis/

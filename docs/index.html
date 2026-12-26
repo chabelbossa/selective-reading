@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Selective Reading for Workflow Planning · Try a decision</title>
+  <meta name="description" content="Try a conflicting instruction and compare six strategies for deciding which facts to check. A local research pilot on 256 synthetic workflows.">
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./observations.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body id="top">
+  <a href="#experiment" class="skip" data-copy="skip">Try the example</a>
+  <header class="wrap">
+    <a class="brand" href="#top"><img src="./mark.svg" alt="" width="34" height="34">Selective Reading</a>
+    <nav aria-label="Navigation">
+      <a href="./explorer.html" data-copy="explorer">Explorer</a>
+      <a href="https://github.com/chabelbossa/selective-reading">GitHub ↗</a>
+      <div class="languages"><a lang="en" hreflang="en" href="?lang=en">EN</a><a lang="fr" hreflang="fr" href="?lang=fr">FR</a></div>
+    </nav>
+  </header>
+  <main>
+    <noscript><p class="wrap">Enable JavaScript to try the example or read the <a href="https://github.com/chabelbossa/selective-reading#readme">full results on GitHub</a>.</p></noscript>
+    <section class="wrap hero" aria-labelledby="question">
+      <div class="intro">
+        <p class="kicker" data-copy="kicker">Research pilot · Workflow planning</p>
+        <h1 id="question" data-copy="title">Which instruction should the planner trust?</h1>
+        <p class="lead" data-copy="lead">A file export depends on a format called snow. Two sources disagree. Read the rule, make a call and compare your answer with the model’s.</p>
+        <a class="down" href="#results" data-copy="cost">What did extra checks cost? ↓</a>
+      </div>
+      <article class="sheet" id="experiment" aria-labelledby="example">
+        <h2 id="example" data-copy="example">Can the export use snow?</h2>
+        <div class="choices" role="group" id="edits" aria-label="Notice">
+          <button data-copy="original" type="button" aria-pressed="true">Original</button>
+          <button data-copy="reverse" type="button" aria-pressed="false">Flip priority</button>
+          <button data-copy="rename" type="button" aria-pressed="false">Swap names</button>
+        </div>
+        <div aria-live="polite" aria-atomic="true">
+          <p class="note" id="hint"></p>
+          <blockquote id="notice" lang="en"></blockquote>
+        </div>
+        <div class="actions" role="group" aria-labelledby="example">
+          <button type="button" data-label="1" data-copy="allow">Allow</button>
+          <button type="button" data-label="0" data-copy="block">Block</button>
+        </div>
+        <div role="status" aria-atomic="true">
+          <div id="feedback" hidden>
+            <strong id="answer"></strong>
+            <p id="prediction"></p>
+          </div>
+        </div>
+      </article>
+    </section>
+    <aside class="insight">
+      <div class="wrap">
+        <div><strong id="fraction"></strong><p data-copy="flipped">model answers changed when the priority rule was reversed</p></div>
+        <p id="binding"></p>
+      </div>
+    </aside>
+    <section class="wrap results" id="results" aria-labelledby="resultTitle">
+      <p class="kicker" data-copy="sample">256 synthetic workflows · Local reader · Seed 11</p>
+      <h2 id="resultTitle" data-copy="resultTitle">Pay for fewer checks, risk more mistakes?</h2>
+      <p data-copy="design">Each strategy receives the same initial estimates. It can pay to reread a notice and decide again, return a plan, report that no plan exists or abstain. The bill includes readings on unanswered requests.</p>
+      <div class="chart">
+        <label for="metric" data-copy="metric">Compare strategies by</label>
+        <select id="metric">
+          <option value="price_sum" data-copy="credits">Total reading credits</option>
+          <option value="answers" data-copy="answers">Answers</option>
+          <option value="bad" data-copy="bad">Wrong answers</option>
+          <option value="conditional" data-copy="conditional">Error among answers</option>
+          <option value="time" data-copy="time">Mean time per request</option>
+        </select>
+        <ol id="bars" aria-live="polite" aria-atomic="true"></ol>
+        <p class="note" id="units"></p>
+      </div>
+      <div class="finding">
+        <p id="comparison"></p>
+        <p data-copy="limit">One-step lookahead cost slightly less than pair separation on this fit. Their ordering changed across seeds. Reading every notice in a single batch was faster on this CPU. These results do not establish a consistent winner.</p>
+      </div>
+      <div class="further">
+        <a class="cta" href="./explorer.html#examples" data-copy="replay">Replay a decision →</a>
+        <a href="https://github.com/chabelbossa/selective-reading/blob/main/reports/redesign/index.md" data-copy="report">Read the study report ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span data-copy="offline">Recorded pilot data · No live model or external API calls</span>
+    <a href="https://github.com/chabelbossa/selective-reading/blob/main/REPRODUCE.md" data-copy="reproduce">Reproduce the study ↗</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Selective Reading | Explore the workflow experiments</title>
+<style>
+:root{--paper:#f6f5f0;--ink:#163039;--faint:#50646b;--line:#d5dedb;--teal:#00685c;--rust:#9e411b;--pale:#e4f1eb;--white:#fff;--sand:#fff0df}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main,header,footer{width:min(1152px,93%);margin:auto}
+header,footer,.spread,.steps,.row{display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding:20px 0}
+header strong{font-weight:730;letter-spacing:.06em}
+header strong:before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--teal);margin-right:10px}
+header a+ a{margin-left:15px}
+a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:4px}
+h1,h2,h3,p,figure{margin:0}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.033em;line-height:1.12}
+h1{font-size:clamp(38px,5.2vw,70px);max-width:780px}
+h2{font-size:clamp(30px,3.5vw,46px);margin:8px 0}
+h3{font-size:19px;letter-spacing:-.01em}
+.intro{padding:42px 0 24px}
+.intro p{font-size:18px;max-width:800px;margin-top:17px}
+.kicker{color:var(--teal);font-size:12px;font-weight:720;letter-spacing:.13em;text-transform:uppercase}
+.controls{display:flex;gap:20px;flex-wrap:wrap;align-items:end;padding-bottom:12px}
+.controls label{flex:1 1 180px;min-width:0}
+.controls label:first-child{flex:2 1 260px}
+.controls .seed{flex:0 1 120px}
+label,small,.small,th,header,footer{font-size:14px}
+label{font-weight:650}
+select,button{border:1px solid #8c9f9f;border-radius:6px;background:var(--white);color:var(--ink);font:inherit;font-size:16px;min-height:44px;padding:8px 12px;cursor:pointer}
+select{display:block;width:100%;max-width:100%;margin-top:5px}
+button:disabled{opacity:.45;cursor:default}
+button:not(:disabled):hover{background:var(--pale)}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible,.scroll:focus-visible{outline:3px solid #cc6526;outline-offset:3px}
+small,.small,footer,th,.sub{color:var(--faint)}
+.sub{max-width:840px}.swipe{display:none}
+code{overflow-wrap:anywhere;font-size:.9em;font-family:ui-monospace,Menlo,monospace}
+#context{min-height:44px}
+#contrast{display:grid;grid-template-columns:1.35fr repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:12px 0}
+.measure{background:var(--white);padding:19px 20px}
+.measure strong{display:block;font-size:clamp(24px,2.8vw,37px);font-weight:585;letter-spacing:-.04em;line-height:1.45}
+.measure:first-child{background:var(--ink);color:white}
+.measure:first-child small{color:#daebe7}
+.measure small{display:block}
+.positive{color:var(--teal)}
+.negative{color:var(--rust)}
+.card{border:1px solid var(--line);border-radius:10px;background:var(--white);padding:22px;margin:18px 0 12px}
+.scroll{overflow:auto;max-width:100%}
+table{width:100%;border-collapse:collapse;font-size:15px;white-space:nowrap;text-align:right}
+th,td{padding:8px 10px;border-bottom:1px solid #e6ebea}
+th{font-weight:580}
+td:first-child,th:first-child{text-align:left;padding-left:10px}
+tr:last-child td{border-bottom:0}
+.comp{background:var(--sand)}
+.focus{background:var(--pale)}
+.bar{display:inline-block;position:relative;width:80px;height:8px;margin-right:9px;background:#d7e2e1;border-radius:2px;vertical-align:middle;overflow:hidden}
+.bar i{display:block;background:#628080;height:100%}
+.focus .bar i{background:var(--teal)}.comp .bar i{background:var(--rust)}
+.cover{text-align:right;min-width:164px}
+.cover span:last-child{display:inline-block;width:54px}
+.mini{min-height:34px;padding:4px 9px;width:auto;font-weight:500;font-size:14px;display:inline-block;margin:0 0 0 4px}
+.card .spread{margin-bottom:12px}
+hr{border:0;border-top:1px solid var(--line);margin:46px 0 29px}
+#examples .controls{margin-top:22px}
+#examples .controls label{flex:1 1 200px}
+#examples .controls label:first-child{flex:1.3 1 255px}
+#examples .card{margin-top:13px}
+#caseGrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+#caseGrid>*{min-width:0}
+#notices article{border-top:1px solid var(--line);padding:14px 0}
+#notices article:last-child{padding-bottom:0}
+article strong{text-transform:capitalize}
+article p{font-family:Georgia,serif;font-size:18px;line-height:1.45}
+article .row{margin-bottom:6px;gap:6px}
+.pill{display:inline-block;font-size:13px;font-weight:650;border-radius:5px;padding:3px 8px;background:#ebefee}
+.paid{background:var(--pale);color:var(--teal)}
+#truth{accent-color:var(--teal);width:18px;height:18px;vertical-align:middle}
+.steps{justify-content:flex-start;gap:7px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.steps button{min-height:39px;min-width:39px;font-size:14px;padding:7px 11px}
+.steps button[aria-current=true]{background:var(--ink);color:white}
+.steps .later{border-style:dashed}
+#current{margin-top:16px;font-size:21px;font-weight:600}
+#path{margin-top:4px;display:block}
+.gauge{height:12px;border-radius:3px;background:#e9efed;position:relative;margin:24px 0 12px}
+#fill{height:100%;background:var(--teal);border-radius:3px}
+#tick{position:absolute;top:-6px;height:24px;border-left:3px solid var(--rust)}
+#decision{background:var(--pale);border-radius:6px;margin-top:18px;padding:11px 13px}
+#decision.warning{background:var(--sand)}
+#verdict{font-weight:630;margin:10px 0 0}
+#command{border:1px solid var(--line);display:block;background:#e9efed;padding:13px 16px;border-radius:6px}
+details{margin:13px 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin:8px 0}
+footer{border-top:1px solid var(--line);margin-top:34px;padding:20px 0 40px}
+#probeCard{display:grid;grid-template-columns:1.35fr 1fr;gap:24px}
+#probeButtons{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+#probeButtons button{font-size:14px;min-height:38px}
+#probeButtons button[aria-pressed=true]{color:white;background:var(--teal);border-color:var(--teal)}
+#probeWords{font:20px/1.55 Georgia,serif;margin:14px 0}
+#probeWords mark{background:#fce8c7;color:var(--ink)}
+#readings{display:grid;gap:13px;margin:16px 0}
+#readings .gauge{margin:7px 0;height:8px}
+#readings .gauge i{display:block;height:100%}
+#readings .gauge:after{content:"";position:absolute;border-left:2px solid var(--ink);left:50%;top:-4px;height:16px}
+@media(max-width:850px){
+ #probeCard{grid-template-columns:1fr;gap:14px}.swipe{display:block;margin:2px 0 5px;color:var(--teal);font-size:13px}
+ #contrast{grid-template-columns:1fr 1fr}#caseGrid{grid-template-columns:1fr;gap:0}
+ .intro{padding:28px 0 18px}.controls{gap:12px}.card{padding:16px}
+ th:first-child,td:first-child{position:sticky;left:0;background:var(--white);box-shadow:1px 0 var(--line);z-index:1}
+ .focus td:first-child{background:var(--pale)}.comp td:first-child{background:var(--sand)}
+}
+@media(max-width:500px){
+ body{font-size:15px}header,footer,.spread{gap:8px}
+ .measure{padding:12px}.measure small{font-size:12px}
+ .controls .seed{flex:1 1 76px}.intro p{font-size:16px}.card{padding:13px}
+ th,td{font-size:14px;padding:8px}th:first-child,td:first-child{padding-left:2px}
+ article p{font-size:17px}.bar{width:39px}.cover{min-width:120px}.controls label:first-child{flex-basis:100%}
+}
+@media print{body{background:white;font-size:12px}main,header,footer{width:100%}
+ .card,.measure{break-inside:avoid}.scroll{overflow:visible}td,th{padding:4px;font-size:10px}
+ #caseGrid{grid-template-columns:1fr}.bar{display:none}.cover{min-width:unset}#contrast{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<header>
+  <a href="./index.html"><strong>SELECTIVE READING</strong></a>
+  <nav aria-label="Page"><a href="#results">Results</a><a href="#examples">Replay</a><a href="#notes">Limits</a></nav>
+</header>
+<main>
+  <noscript>Enable local JavaScript to explore the stored evidence. The <a href="https://github.com/chabelbossa/selective-reading/blob/main/reports/redesign/index.md">Markdown report</a> also lists results.</noscript>
+  <div class="intro">
+    <div class="kicker">Exploratory pilot &nbsp; / &nbsp; December 2026</div>
+    <h1>What changes when the wording is new?</h1>
+    <p>Two sources can disagree. A planner pays for another reading only when it chooses to. Compare what each policy spends, how often it answers and how many answers fail.</p>
+  </div>
+  <section id="results" aria-label="Policy comparisons">
+    <div class="controls">
+      <label>Experiment<select id="arm"></select></label>
+      <label class="seed">Seed<select id="seed"><option>11</option><option>23</option><option>47</option></select></label>
+      <label>Compare pair with<select id="other"></select></label>
+    </div>
+    <p id="context" class="sub"></p>
+    <div id="contrast" aria-live="polite"></div>
+    <p class="small" id="caution"></p>
+    <div class="card">
+      <div class="spread">
+        <h3 id="sample">All workflows</h3>
+        <label>Sort by <select class="mini" id="sort"><option value="default">Policy</option><option value="price">Lowest price</option><option value="coverage">Most answers</option><option value="time">Least time</option><option value="bad">Fewest errors</option></select></label>
+      </div>
+      <span class="swipe">Scroll the table sideways for errors, calls and timing →</span>
+      <div class="scroll" tabindex="0" role="region" aria-label="Policy results, scroll horizontally on a small screen">
+      <table>
+        <thead><tr><th scope="col">Policy</th><th scope="col">Total price</th><th scope="col">Coverage</th><th scope="col">Wrong</th><th scope="col">Wrong / answers</th><th scope="col">Paid items</th><th scope="col">Paid calls</th><th scope="col">Time (ms)</th></tr></thead>
+        <tbody id="operating"></tbody>
+      </table>
+      </div>
+      <p class="small" id="units"></p>
+    </div>
+    <p id="source" class="small"></p>
+    <details><summary>Compare the three matched language settings</summary>
+      <p id="matchCaption"></p>
+      <div class="scroll" tabindex="0" role="region" aria-label="Results for the same graphs across local language settings">
+        <table><thead><tr><th>Local wording</th><th>Paid bit errors</th><th>Pair price</th><th>Answers</th><th>Wrong returns</th><th>Entropy price</th></tr></thead><tbody id="matched"></tbody></table>
+      </div>
+      <p>Reused and unseen layouts share the same trained weights, source identities and report order. The original generator requires a separate fit. All three calibrate on their own wording.</p>
+    </details>
+    <details><summary>How to compare these policies</summary>
+      <p>Pair separation asks which fact distinguishes worlds that accept the proposed answer from those that reject it. Entropy chooses uncertainty per credit. One-step value considers the best available answer under each possible reading. Two-step value allows one further purchase that depends on the first response. Expected margin forecasts the change in the stopping score.</p>
+      <p>All share the same public inputs and potential readings within a run. Each gets a separate cutoff from 199 calibration workflows. The paired interval resamples whole test workflows 2,000 times, holding all fits fixed. A saving can coincide with more mistakes or more abstention.</p>
+    </details>
+  </section>
+  <hr>
+  <section id="examples" aria-labelledby="traceHeading">
+    <div class="kicker">Case review &nbsp; / &nbsp; local readers, seed 11</div>
+    <h2 id="traceHeading">Follow one decision</h2>
+    <p class="sub">Change the wording while keeping the graph, hidden facts and prices fixed. Move through a recorded trace. Reveal the evaluator’s answers to check what the policy missed.</p>
+    <div class="controls">
+      <label>Example<select id="case"></select></label>
+      <label>Wording<select id="variant"></select></label>
+      <label>Policy<select id="policy"></select></label>
+    </div>
+    <div class="spread">
+      <code id="key"></code>
+      <label><input id="truth" type="checkbox"> Reveal hidden truth</label>
+    </div>
+    <div id="caseGrid">
+      <section class="card" aria-label="Notice text">
+        <div class="spread"><h3>What the readers see</h3><span class="small" id="factNote"></span></div>
+        <div id="notices"></div>
+      </section>
+      <section class="card" aria-label="Decision steps">
+        <div class="spread"><h3>Acquisition trace</h3><small id="cursor"></small></div>
+        <div class="steps" id="steps" role="group" aria-label="Trace steps"></div>
+        <div aria-live="polite">
+          <div id="current"></div>
+          <p id="charge" class="small"></p>
+          <code id="path"></code>
+          <div class="gauge" aria-hidden="true"><div id="fill"></div><div id="tick"></div></div>
+          <div class="spread"><span id="margin" class="positive"></span><span id="cutoff" class="negative"></span></div>
+          <p id="decision"></p>
+          <p id="verdict"></p>
+          <p id="scope" class="small"></p>
+        </div>
+        <details>
+          <summary>Candidate routes and public constraints</summary>
+          <p class="small" id="clauses"></p>
+          <div class="scroll" tabindex="0" role="region" aria-label="All candidate routes">
+            <table><thead><tr><th>Path</th><th>Cost</th><th>Requires</th><th id="availability"></th></tr></thead><tbody id="routes"></tbody></table>
+          </div>
+        </details>
+      </section>
+    </div>
+    <p class="small">Probabilities refer to the enabled state. A paid reading replaces the current estimate. The dashed steps are hypothetical readings after a live exit. Only the executed prefix is charged.</p>
+    <details><summary>Replay after generating the run</summary>
+      <p class="small">Run this in the repository root. For a matrix run, replace <code>runs/</code> with your matrix directory, for example <code>"$matrix"/</code>.</p>
+      <code id="command"></code>
+    </details>
+  </section>
+  <hr>
+  <section aria-labelledby="probeHeading">
+    <div class="kicker">After the pilot &nbsp; / &nbsp; one notice, seed 11</div>
+    <h2 id="probeHeading">Does the reader follow the rule?</h2>
+    <p class="sub">Keep both reports fixed and change which one wins. Then try exchanging the names everywhere. This uses the same frozen classifiers on edited notices, outside the workflow experiment.</p>
+    <div class="card" id="probeCard">
+      <div>
+        <h3>The snow-format notice</h3>
+        <div id="probeButtons" role="group" aria-label="Choose an edit">
+          <button type="button" aria-pressed="true">Original</button>
+          <button type="button" aria-pressed="false">Reverse priority</button>
+          <button type="button" aria-pressed="false">Rename both</button>
+        </div>
+        <p id="probeWords"></p>
+        <p id="probeVerdict" aria-live="polite"></p>
+      </div>
+      <div>
+        <h3>Estimated chance of being enabled</h3>
+        <div id="readings"></div>
+        <p class="small">The line marks 50%. Only reversing priority should flip the answer. The paid classifier stayed below the line for all three texts.</p>
+      </div>
+    </div>
+    <p class="small">Across 289 unmarked conflicts, the paid model changed class after 22 priority reversals and 38 consistent renamings. Only 16 original and reversed pairs were both correct.</p>
+  </section>
+  <hr>
+  <section id="notes">
+    <div class="kicker">Interpretation</div>
+    <h2>What the certificate covers</h2>
+    <p class="sub">A verified answer works in every world retained at the cutoff. A mistaken reading can exclude the real world. The 5% target concerns the probability of a wrong return over exchangeable calibration and future workflows. It does not bound errors among answers or guarantee performance on the lexical or route challenges.</p>
+  </section>
+</main>
+<footer><span>Selective Reading &nbsp; / &nbsp; Synthetic workflows</span><span><a href="https://github.com/chabelbossa/selective-reading">Source and reproduction guide</a></span></footer>
+<script type="application/json" id="evidence">DATA_SLOT</script>
+<script>SCRIPT_SLOT</script>
+</body>
+</html>

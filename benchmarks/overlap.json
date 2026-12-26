@@ -1,0 +1,7 @@
+{
+  "schema":"workflow.v1",
+  "source":"s", "goal":"t", "nodes":["s","t"],
+  "facts":[{"id":"a","price":1},{"id":"b","price":1}],
+  "cnf":[["-a","b"]], "epsilon":0,
+  "edges":[["A","s","t",1,["-b"]],["B","s","t",1,["-a"]]]
+}

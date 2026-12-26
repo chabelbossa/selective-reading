@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 590" width="1120" height="590" role="img" aria-labelledby="title desc">
+<title id="title">Paid acquisition versus answer coverage</title>
+<desc id="desc">Each number identifies a policy in the table. Overlapping points have separate numbered callouts. All requests contribute to cost.</desc>
+<rect width="1120" height="590" fill="#ffffff"/>
+<g font-family="Helvetica Neue, Arial, sans-serif" font-size="15" style="font-variant-numeric:tabular-nums">
+<text x="44.0" y="46.0" fill="#142d42" font-size="30" text-anchor="start" font-weight="700">What does an answer cost?</text>
+<text x="45.0" y="76.0" fill="#506477" font-size="17" text-anchor="start" font-weight="400">Track N   /   encoder   /   seed 11   /   256 held-out workflows   /   decision rule</text>
+<text x="46.0" y="121.0" fill="#506477" font-size="15" text-anchor="start" font-weight="600">Answer coverage</text>
+<path d="M96.0 488.0 L610.0 488.0" stroke="#dce6eb" stroke-width="1" fill="none"/>
+<text x="82.0" y="493.0" fill="#506477" font-size="14" text-anchor="end" font-weight="400">0%</text>
+<path d="M96.0 420.0 L610.0 420.0" stroke="#dce6eb" stroke-width="1" fill="none"/>
+<text x="82.0" y="425.0" fill="#506477" font-size="14" text-anchor="end" font-weight="400">20%</text>
+<path d="M96.0 352.0 L610.0 352.0" stroke="#dce6eb" stroke-width="1" fill="none"/>
+<text x="82.0" y="357.0" fill="#506477" font-size="14" text-anchor="end" font-weight="400">40%</text>
+<path d="M96.0 284.0 L610.0 284.0" stroke="#dce6eb" stroke-width="1" fill="none"/>
+<text x="82.0" y="289.0" fill="#506477" font-size="14" text-anchor="end" font-weight="400">60%</text>
+<path d="M96.0 216.0 L610.0 216.0" stroke="#dce6eb" stroke-width="1" fill="none"/>
+<text x="82.0" y="221.0" fill="#506477" font-size="14" text-anchor="end" font-weight="400">80%</text>
+<path d="M96.0 148.0 L610.0 148.0" stroke="#dce6eb" stroke-width="1" fill="none"/>
+<text x="82.0" y="153.0" fill="#506477" font-size="14" text-anchor="end" font-weight="400">100%</text>
+<path d="M96.0 148.0 L96.0 488.0" stroke="#dce6eb" stroke-width="1" fill="none"/>
+<text x="96.0" y="513.0" fill="#506477" font-size="14" text-anchor="middle" font-weight="400">0</text>
+<path d="M198.8 148.0 L198.8 488.0" stroke="#dce6eb" stroke-width="1" fill="none"/>
+<text x="198.8" y="513.0" fill="#506477" font-size="14" text-anchor="middle" font-weight="400">2</text>
+<path d="M301.6 148.0 L301.6 488.0" stroke="#dce6eb" stroke-width="1" fill="none"/>
+<text x="301.6" y="513.0" fill="#506477" font-size="14" text-anchor="middle" font-weight="400">4</text>
+<path d="M404.4 148.0 L404.4 488.0" stroke="#dce6eb" stroke-width="1" fill="none"/>
+<text x="404.4" y="513.0" fill="#506477" font-size="14" text-anchor="middle" font-weight="400">6</text>
+<path d="M507.2 148.0 L507.2 488.0" stroke="#dce6eb" stroke-width="1" fill="none"/>
+<text x="507.2" y="513.0" fill="#506477" font-size="14" text-anchor="middle" font-weight="400">8</text>
+<path d="M610.0 148.0 L610.0 488.0" stroke="#dce6eb" stroke-width="1" fill="none"/>
+<text x="610.0" y="513.0" fill="#506477" font-size="14" text-anchor="middle" font-weight="400">10</text>
+<path d="M96.0 148.0 L96.0 488.0" stroke="#506477" stroke-width="1" fill="none"/>
+<path d="M96.0 488.0 L610.0 488.0" stroke="#506477" stroke-width="1" fill="none"/>
+<text x="353.0" y="548.0" fill="#142d42" font-size="16" text-anchor="middle" font-weight="600">Mean paid price per request</text>
+<text x="672.0" y="120.0" fill="#506477" font-size="14" text-anchor="start" font-weight="600">Policy</text>
+<text x="932.0" y="120.0" fill="#506477" font-size="14" text-anchor="end" font-weight="600">Price</text>
+<text x="1013.0" y="120.0" fill="#506477" font-size="14" text-anchor="end" font-weight="600">Cover</text>
+<text x="1090.0" y="120.0" fill="#506477" font-size="14" text-anchor="end" font-weight="600">Bad / N</text>
+<path d="M665.0 133.0 L1094.0 133.0" stroke="#dce6eb" stroke-width="1" fill="none"/>
+<circle cx="683.0" cy="153.0" r="11" fill="#007d70"/>
+<text x="683.0" y="157.0" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="600">1</text>
+<text x="703.0" y="158.0" fill="#142d42" font-size="15" text-anchor="start" font-weight="600">Pair separation</text>
+<text x="932.0" y="158.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">8.05</text>
+<text x="1013.0" y="158.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">14.5%</text>
+<text x="1090.0" y="158.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">2.7%</text>
+<path d="M665.0 172.0 L1094.0 172.0" stroke="#dce6eb" stroke-width="1" fill="none"/>
+<path d="M510.0 438.9 L534.0 438.9" stroke="#007d70" stroke-width="1.25" fill="none"/>
+<circle cx="683.0" cy="193.0" r="11" fill="#b1441d"/>
+<text x="683.0" y="197.0" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="600">2</text>
+<text x="703.0" y="198.0" fill="#142d42" font-size="15" text-anchor="start" font-weight="600">Entropy / price</text>
+<text x="932.0" y="198.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">8.00</text>
+<text x="1013.0" y="198.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">15.2%</text>
+<text x="1090.0" y="198.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">3.1%</text>
+<path d="M665.0 212.0 L1094.0 212.0" stroke="#dce6eb" stroke-width="1" fill="none"/>
+<path d="M507.2 436.2 L513.4 459.4" stroke="#b1441d" stroke-width="1.25" fill="none"/>
+<circle cx="683.0" cy="233.0" r="11" fill="#506477"/>
+<text x="683.0" y="237.0" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="600">3</text>
+<text x="703.0" y="238.0" fill="#142d42" font-size="15" text-anchor="start" font-weight="400">Path first</text>
+<text x="932.0" y="238.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">8.00</text>
+<text x="1013.0" y="238.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">14.8%</text>
+<text x="1090.0" y="238.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">3.5%</text>
+<path d="M665.0 252.0 L1094.0 252.0" stroke="#dce6eb" stroke-width="1" fill="none"/>
+<path d="M507.0 437.5 L486.2 449.5" stroke="#506477" stroke-width="1.25" fill="none"/>
+<circle cx="683.0" cy="273.0" r="11" fill="#506477"/>
+<text x="683.0" y="277.0" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="600">4</text>
+<text x="703.0" y="278.0" fill="#142d42" font-size="15" text-anchor="start" font-weight="400">Region pairs</text>
+<text x="932.0" y="278.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">8.03</text>
+<text x="1013.0" y="278.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">14.8%</text>
+<text x="1090.0" y="278.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">2.7%</text>
+<path d="M665.0 292.0 L1094.0 292.0" stroke="#dce6eb" stroke-width="1" fill="none"/>
+<path d="M508.8 437.5 L508.8 413.5" stroke="#506477" stroke-width="1.25" fill="none"/>
+<circle cx="683.0" cy="313.0" r="11" fill="#506477"/>
+<text x="683.0" y="317.0" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="600">5</text>
+<text x="703.0" y="318.0" fill="#142d42" font-size="15" text-anchor="start" font-weight="400">Random</text>
+<text x="932.0" y="318.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">7.88</text>
+<text x="1013.0" y="318.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">16.4%</text>
+<text x="1090.0" y="318.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">3.9%</text>
+<path d="M665.0 332.0 L1094.0 332.0" stroke="#dce6eb" stroke-width="1" fill="none"/>
+<path d="M501.2 432.2 L480.4 420.2" stroke="#506477" stroke-width="1.25" fill="none"/>
+<circle cx="683.0" cy="353.0" r="11" fill="#506477"/>
+<text x="683.0" y="357.0" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="600">6</text>
+<text x="703.0" y="358.0" fill="#142d42" font-size="15" text-anchor="start" font-weight="400">MLP ranker</text>
+<text x="932.0" y="358.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">8.02</text>
+<text x="1013.0" y="358.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">14.5%</text>
+<text x="1090.0" y="358.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">2.7%</text>
+<path d="M665.0 372.0 L1094.0 372.0" stroke="#dce6eb" stroke-width="1" fill="none"/>
+<path d="M508.0 438.9 L539.1 470.0" stroke="#506477" stroke-width="1.25" fill="none"/>
+<circle cx="683.0" cy="393.0" r="11" fill="#506477"/>
+<text x="683.0" y="397.0" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="600">7</text>
+<text x="703.0" y="398.0" fill="#142d42" font-size="15" text-anchor="start" font-weight="400">Linear ranker</text>
+<text x="932.0" y="398.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">8.02</text>
+<text x="1013.0" y="398.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">14.5%</text>
+<text x="1090.0" y="398.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">2.7%</text>
+<path d="M665.0 412.0 L1094.0 412.0" stroke="#dce6eb" stroke-width="1" fill="none"/>
+<path d="M508.0 438.9 L486.0 477.0" stroke="#506477" stroke-width="1.25" fill="none"/>
+<circle cx="683.0" cy="433.0" r="11" fill="#3d52ad"/>
+<text x="683.0" y="437.0" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="600">8</text>
+<text x="703.0" y="438.0" fill="#142d42" font-size="15" text-anchor="start" font-weight="400">Read all</text>
+<text x="932.0" y="438.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">9.13</text>
+<text x="1013.0" y="438.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">13.7%</text>
+<text x="1090.0" y="438.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">2.3%</text>
+<path d="M665.0 452.0 L1094.0 452.0" stroke="#dce6eb" stroke-width="1" fill="none"/>
+<path d="M565.4 441.5 L589.4 441.5" stroke="#3d52ad" stroke-width="1.25" fill="none"/>
+<circle cx="683.0" cy="473.0" r="11" fill="#506477"/>
+<text x="683.0" y="477.0" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="600">9</text>
+<text x="703.0" y="478.0" fill="#142d42" font-size="15" text-anchor="start" font-weight="400">Cheap only</text>
+<text x="932.0" y="478.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">0.00</text>
+<text x="1013.0" y="478.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">16.0%</text>
+<text x="1090.0" y="478.0" fill="#142d42" font-size="15" text-anchor="end" font-weight="400">3.9%</text>
+<path d="M665.0 492.0 L1094.0 492.0" stroke="#dce6eb" stroke-width="1" fill="none"/>
+<path d="M96.0 433.5 L120.0 433.5" stroke="#506477" stroke-width="1.25" fill="none"/>
+<circle cx="510.0" cy="438.9" r="4.2" fill="#142d42"/>
+<circle cx="507.2" cy="436.2" r="4.2" fill="#142d42"/>
+<circle cx="507.0" cy="437.5" r="4.2" fill="#142d42"/>
+<circle cx="508.8" cy="437.5" r="4.2" fill="#142d42"/>
+<circle cx="501.2" cy="432.2" r="4.2" fill="#142d42"/>
+<circle cx="508.0" cy="438.9" r="4.2" fill="#142d42"/>
+<circle cx="508.0" cy="438.9" r="4.2" fill="#142d42"/>
+<circle cx="565.4" cy="441.5" r="4.2" fill="#142d42"/>
+<circle cx="96.0" cy="433.5" r="4.2" fill="#142d42"/>
+<circle cx="534.0" cy="438.9" r="11" fill="#007d70"/>
+<text x="534.0" y="442.9" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="600">1</text>
+<circle cx="513.4" cy="459.4" r="11" fill="#b1441d"/>
+<text x="513.4" y="463.4" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="600">2</text>
+<circle cx="486.2" cy="449.5" r="11" fill="#506477"/>
+<text x="486.2" y="453.5" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="600">3</text>
+<circle cx="508.8" cy="413.5" r="11" fill="#506477"/>
+<text x="508.8" y="417.5" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="600">4</text>
+<circle cx="480.4" cy="420.2" r="11" fill="#506477"/>
+<text x="480.4" y="424.2" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="600">5</text>
+<circle cx="539.1" cy="470.0" r="11" fill="#506477"/>
+<text x="539.1" y="474.0" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="600">6</text>
+<circle cx="486.0" cy="477.0" r="11" fill="#506477"/>
+<text x="486.0" y="481.0" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="600">7</text>
+<circle cx="589.4" cy="441.5" r="11" fill="#3d52ad"/>
+<text x="589.4" y="445.5" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="600">8</text>
+<circle cx="120.0" cy="433.5" r="11" fill="#506477"/>
+<text x="120.0" y="437.5" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="600">9</text>
+<text x="668.0" y="535.0" fill="#506477" font-size="14" text-anchor="start" font-weight="400">A dot may represent several policies.</text>
+<text x="668.0" y="557.0" fill="#506477" font-size="14" text-anchor="start" font-weight="400">Bad / N counts wrong answers over all requests.</text>
+</g></svg>

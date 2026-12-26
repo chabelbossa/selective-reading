@@ -1,0 +1,58 @@
+{
+  "decisions": 131090,
+  "exact_sha256": "e1e1e14ab80040c4dbe7d61fde7f257cf408a187da560feb7af20bb692bf40cb",
+  "id": "hard-pilot-local-a2f32a089f09",
+  "in_memory_mutations_rejected": {
+    "different fact": 20,
+    "early exit": 20,
+    "wrong invoice": 20,
+    "wrong optimum": 20
+  },
+  "paid_steps": 298539,
+  "paid_steps_by_method": {
+    "entropy": 89362,
+    "optimal": 46081,
+    "pair": 62785,
+    "voi": 51881,
+    "voi2": 48430
+  },
+  "prices": {
+    "base": {
+      "entropy": 5.245936414930555,
+      "optimal": 3.2410237630208334,
+      "pair": 3.919479709201389,
+      "voi": 3.457283528645833,
+      "voi2": 3.3222412109375
+    },
+    "epsilon1": {
+      "entropy": 5.126372612847222,
+      "optimal": 3.1761149088541667,
+      "pair": 3.8434705946180556,
+      "voi": 3.3802978515625,
+      "voi2": 3.2571370442708334
+    },
+    "epsilon3": {
+      "entropy": 4.811162651909722,
+      "optimal": 2.984122721354167,
+      "pair": 3.653171115451389,
+      "voi": 3.1982828776041665,
+      "voi2": 3.0603597005208334
+    },
+    "mesh": {
+      "entropy": 7.441567460317461,
+      "optimal": 5.30374503968254,
+      "pair": 6.310050843253968,
+      "voi": 5.7444785466269845,
+      "voi2": 5.6090184771825395
+    },
+    "unit": {
+      "entropy": 2.923415798611111,
+      "optimal": 1.6528076171875,
+      "pair": 1.7622802734375,
+      "voi": 1.8414876302083334,
+      "voi2": 1.7037679036458333
+    }
+  },
+  "seed": 11,
+  "settings": 1056
+}

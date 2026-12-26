@@ -1,0 +1,8 @@
+{
+  "profile": "pilot", "root": 1729, "model_seeds": [11, 23, 47],
+  "train": 128, "validation": 64, "calibration": 199, "test": 256,
+  "pairs_per_type": 32, "stress_per_type": 32, "audit": 400,
+  "alpha": "0.05", "lambda": 4, "bootstrap": 2000, "warmup": 5,
+  "primary": "pair vs entropy, decision, paid price, epsilon=0, seed=11",
+  "sensitivity": ["unit", "epsilon1", "epsilon3"]
+}
